@@ -1,0 +1,38 @@
+name: soc-noc
+version: 0.1.0
+spec: '0.3'
+identity:
+  slug: soc-noc-xirang
+  display_name: NoC multicore reference SoC
+  category: soc
+  maturity: simulated
+  summary: Reference SoC assembling rvcore, memory, UART, ainfo, and the OpenXiRang 2x2 Mesh NoC fabric.
+bus: apb4
+instances:
+- name: cpu0
+  of: rvcore
+- name: sram0
+  of: sram
+  addr: 0x10000000
+- name: uart0
+  of: uart
+  addr: 0x10001000
+- name: ainfo0
+  of: ainfo
+  addr: 0x10002000
+deps:
+  hwcore: ^0.1
+  amba: ^0.1
+  noc: ^0.1
+  rvcore: ^0.1
+  sram: ^0.1
+  uart: ^0.1
+  ainfo: ^0.1
+tasks:
+  mesh:
+    desc: Verify 2x2 Mesh NoC packet routing alongside soc-noc assembly
+    run: bash htest/mesh.sh {{out}}
+    timeout: 600
+test:
+  upstream:
+  - { name: mesh, task: mesh, timeout: 600 }
