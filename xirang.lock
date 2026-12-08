@@ -1,0 +1,57 @@
+xirang-lock: 1
+top: soc-noc
+packages:
+- name: ainfo
+  version: 0.1.0
+  kind: ip
+  source:
+    path: ainfo
+  digest: sha256:31161436ea6ae99e2782d5a4cce96949
+- name: amba
+  version: 0.1.0
+  kind: library
+  source:
+    path: amba
+  digest: sha256:459a82addcf8b1b91be0fecf505c4fd4
+- name: hwcore
+  version: 0.1.0
+  kind: library
+  source:
+    path: hwcore
+  digest: sha256:ccf98a0cce9f2e115b20473d4f4b42e0
+- name: noc
+  version: 0.1.0
+  kind: library
+  source:
+    path: noc
+  digest: sha256:7a811ec410b66b14184b311517f7a859
+- name: rvcore
+  version: 0.1.0
+  kind: ip
+  source:
+    path: rvcore
+  digest: sha256:12d07bf8c7d7206271a354c3d60f70df
+- name: rvfi
+  version: 0.1.0
+  kind: library
+  source:
+    path: rvfi
+  digest: sha256:684cea9ed34530f3defd4cefdf650bb6
+- name: soc-noc
+  version: 0.1.0
+  kind: ip
+  source:
+    path: soc-noc
+  digest: sha256:43f2295df36ce37961ad498b4d683398
+- name: sram
+  version: 0.1.0
+  kind: ip
+  source:
+    path: sram
+  digest: sha256:346f15cdc21d2ac4c8cf833e92a4bc20
+- name: uart
+  version: 0.1.0
+  kind: ip
+  source:
+    path: uart
+  digest: sha256:dcc0b64c1447b1b51b4822445c3c26a8
